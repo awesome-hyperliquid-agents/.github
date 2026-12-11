@@ -7,4 +7,4 @@ An open list of what an AI agent can use to research, simulate and trade on Hype
 - **Add or fix an entry:** [CONTRIBUTING.md](https://github.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents/blob/main/CONTRIBUTING.md)
 - **Report a problem with a listed tool:** [SECURITY.md](https://github.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents/blob/main/SECURITY.md)
 
-Maintained by the [senpi.ai](https://senpi.ai) team for now and open to everyone, including the teams behind the listed projects. Co-owners from outside Senpi are being added soon.
+This list is maintained by [@betashop](https://github.com/betashop) and [@AlexjComeau](https://github.com/AlexjComeau) from the [senpi.ai](https://senpi.ai) team and is open to everyone, including the teams behind the projects listed here. Senpi's own entries follow the same rules and go through the same review as any other entry. We will be adding more non-Senpi affiliated co-owners/curators in the very near term.
